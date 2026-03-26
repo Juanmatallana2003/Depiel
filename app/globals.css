@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #D4AF37;
+  --color-rosegold: #E9C4B6;
+  --color-black: #1A1A1A;
+  --color-white: #FFFFFF;
+
+  --font-serif: var(--font-playfair), serif;
+  --font-sans: var(--font-montserrat), sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
